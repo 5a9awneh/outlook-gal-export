@@ -1,0 +1,19 @@
+# Output files — contain real contact data, never commit
+GAL_Export.csv
+GAL_Sample.csv
+*.csv
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE artifacts
+.vscode/
+.idea/
+*.suo
+
+# Temp / backup
+*.tmp
+*.bak
+*.orig
